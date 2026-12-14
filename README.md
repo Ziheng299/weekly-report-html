@@ -93,4 +93,4 @@ weekly-report/
 └── scripts/build.mjs           # 无依赖生成器
 ```
 
-离线编辑和模板分层参考 [YFan-L/weekly-report-html-skill](https://github.com/YFan-L/weekly-report-html-skill/tree/main/weekly-report-html)，写作参考[王思睿的 4P 方法](https://zhuanlan.zhihu.com/p/473587204)和 [Zoho Projects 的项目周报写法](https://www.zoho.com.cn/projects/articles/publication.html)：结果写给安排工作的人看，技术细节留给需要核对的人；未完成项如实交代，不把测试通过率写成项目完成率。参考来源与本项目的取舍记录在 [SKILL.md](weekly-report/SKILL.md) 和 [writing.md](weekly-report/references/writing.md) 中。
+离线编辑和模板分层参考 [YFan-L/weekly-report-html-skill](https://github.com/YFan-L/weekly-report-html-skill)，写作参考[王思睿的 4P 方法](https://zhuanlan.zhihu.com/p/473587204)和 [Zoho Projects 的项目周报写法](https://www.zoho.com.cn/projects/articles/publication.html)：结果写给安排工作的人看，技术细节留给需要核对的人；未完成项如实交代，不把测试通过率写成项目完成率。参考来源与本项目的取舍记录在 [SKILL.md](weekly-report/SKILL.md) 和 [writing.md](weekly-report/references/writing.md) 中。
