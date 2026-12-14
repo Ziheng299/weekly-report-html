@@ -2,7 +2,7 @@
 
 把零散的开发记录写成一份可以直接在组会上讲的个人周报。适合应用研究和工程研发：同事能看出你做了哪部分、验证到哪一步，以及下周准备先做什么。
 
-默认生成 Markdown 短稿；需要展示或继续改稿时，可以生成一份**离线可编辑的 HTML**。v0.5.0 的默认版式是浅雾灰纸面、雾蓝状态标签，右上角用单行小字标报告周期。正文只保留 **本周进展** 和 **下周计划**。
+默认生成 Markdown 短稿；需要展示或继续改稿时，可以生成一份**离线可编辑的 HTML**。v0.6.0 的正式版式用一张浅灰蓝圆角外卡包住整份周报，右上角用单行小字标报告周期。里面只有 **01 本周进展**、**02 下周计划** 两张栏目卡；独立事项之间用细横线分隔，不逐项套卡。
 
 [查看 Skill 规则](weekly-report/SKILL.md) · [查看写作示例](weekly-report/references/writing.md) · [下载 HTML 样稿](https://github.com/Ziheng299/weekly-report-html/raw/refs/heads/main/weekly-report/assets/weekly-preview.html)
 
