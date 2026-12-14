@@ -2,7 +2,7 @@
 
 把零散的开发记录写成一份可以直接在组会上讲的个人周报。适合应用研究和工程研发：同事能看出你做了哪部分、验证到哪一步，以及下周准备先做什么。
 
-默认生成 Markdown 短稿；需要展示或继续改稿时，可以生成一份**离线可编辑的 HTML**。页面用近白淡绿底色，右上角标报告周期，正文只保留 **本周进展** 和 **下周计划**。
+默认生成 Markdown 短稿；需要展示或继续改稿时，可以生成一份**离线可编辑的 HTML**。v0.5.0 的默认版式是浅雾灰纸面、雾蓝状态标签，右上角用单行小字标报告周期。正文只保留 **本周进展** 和 **下周计划**。
 
 [查看 Skill 规则](weekly-report/SKILL.md) · [查看写作示例](weekly-report/references/writing.md) · [下载 HTML 样稿](https://github.com/Ziheng299/weekly-report-html/raw/refs/heads/main/weekly-report/assets/weekly-preview.html)
 
@@ -10,11 +10,31 @@
 
 下载上面的 HTML 样稿，用浏览器打开。点页脚 **编辑周报**，试着改一句话、选中几个字加粗，再点 **下载副本**。重新打开副本，内容、格式和编辑功能都会保留。要从头写，选 **新建空白副本**，不会动当前这一份。
 
-## 作为 Agent Skill 使用
+## 安装到 WorkBuddy
 
-克隆或下载本仓库，把里面的 **`weekly-report/`** 文件夹放入支持 Agent Skills 的客户端技能目录；不要把整个 `weekly-report-html/` 仓库作为技能目录。在 WorkBuddy 中，用户级目录是 `~/.workbuddy/skills/`，安装后应能找到 `~/.workbuddy/skills/weekly-report/SKILL.md`。
+两种方式任选其一，不需要重复安装。
 
-可以这样提需求：
+- **有技能包 `weekly-report.zip`**：打开「专家·技能·连接器 → 技能 → 添加技能 → 上传技能」，选择这个 ZIP，然后在「已安装」中确认 `weekly-report` 已启用。[官方安装说明](https://www.workbuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Function-Description/Skills-Market)
+- **从 GitHub 源码安装（macOS / Linux）**：下载或克隆本仓库，在仓库根目录运行下面的命令。只复制 `weekly-report/` 子目录，不要直接导入 GitHub 的整个源码 ZIP。这是用户级安装，跨项目可用；遇到已有安装则停止，不覆盖自己的改动。
+
+```bash
+mkdir -p "$HOME/.workbuddy/skills"
+if [ ! -e "$HOME/.workbuddy/skills/weekly-report" ] && [ ! -L "$HOME/.workbuddy/skills/weekly-report" ]; then
+  cp -R weekly-report "$HOME/.workbuddy/skills/weekly-report"
+else
+  echo "已有同名技能，未覆盖。"
+fi
+```
+
+安装后入口是 `~/.workbuddy/skills/weekly-report/SKILL.md`。新开一个 WorkBuddy 对话，直接点名技能并贴随手记即可。日常写周报不用写 JSON，也不用运行构建命令。
+
+## 平时怎么用
+
+- **写组会短稿**：`用 weekly-report 把下面的随手记整理成个人研发周报。` 接着贴记录，最好说清谁做了什么、在哪个环境验证过、下周准备做什么。
+- **生成网页版**：在同一句后加 `请生成可在浏览器里编辑的 HTML。` 需要报告周期就写明起止日期。
+- **只润色旧稿**：`用 weekly-report 润色下面这份周报，不新增事项，不改变分工和完成程度。`
+
+例如：
 
 > 用 weekly-report 整理我的组会周报。架构师定了流程，我接了查询接口和结果卡片，只用模拟数据跑过内部预演。下周拿到样例后核对真实字段。请不要把预演写成已上线。
 

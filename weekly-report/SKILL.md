@@ -3,7 +3,7 @@ name: weekly-report
 description: 将应用研究与工程研发人员的零散工作记录整理为中文个人组会周报，或润色已有周报。适用于“帮我写本周研发周报”“把这些记录整理成我在组会上讲的进展”“这份个人周报改自然一点”。不用于周会纪要、客户通报、销售战报、绩效自评或一般技术问答。
 agent_created: true
 metadata:
-  version: "0.4.2"
+  version: "0.5.0"
 ---
 
 # 研发个人周报
@@ -48,7 +48,7 @@ metadata:
 
 默认只交一份可直接贴入组会文档的 Markdown 短稿。两级标题足够，靠左排版、正常字距；只加粗最值得扫到的结果或限制，不逐条加标签。去掉格式后，项目、状态和计划仍应读得懂。除非用户要求，不附写作过程、评分、改写说明或平行版本。
 
-富文本或网页版参照 [可编辑样稿](assets/weekly-preview.html)。用接近白色的淡绿底（正文纸面 `#F8FCF9`，外背景 `#EFF7F2`）与墨色正文，只有状态和小标记使用低饱和松叶绿；勿为每个板块分配不同颜色。右上角用单行 12px、常规字重显示周期（如 `2026.12.07 – 12.11`）。日期只作辅助，不加周期标签、日历框或色块；跨年写全两端年份。桌面左栏放栏目名、右栏读正文；窄屏上下排。只强调一条关键结果，重要分工、验证范围及影响排期的信息常显，纯技术细节按需折叠。排期问题仍在下周原条目。真实稿不得沿用样稿数据。
+富文本或网页版参照 [可编辑样稿](assets/weekly-preview.html)。用浅雾灰纸面（`#F1F2F5`）、略深的灰蓝外背景（`#DFE4EB`）与墨色正文。页眉右上有一层很淡的雾蓝；状态用小标签，主项目不铺色块，不为两个板块分配不同颜色。右上角用单行 12px、常规字重显示周期（如 `2026.12.07 – 12.11`）。日期只作辅助，不加周期标签、日历框或色块；跨年写全两端年份。桌面左栏放栏目名、右栏读正文；窄屏上下排。只强调一条关键结果，重要分工、验证范围及影响排期的信息常显，纯技术细节按需折叠。排期问题仍在下周原条目。真实稿不得沿用样稿数据。
 
 ## HTML 制作、改稿与留档
 
@@ -78,4 +78,4 @@ metadata:
 
 不要补写“客户已提出导出需求”，也不要因为例子里有外部依赖而添加导师确认项。
 
-设计参考（不用在每周成稿中引用）：[Anthropic 3P](https://github.com/anthropics/skills/blob/main/skills/internal-comms/examples/3p-updates.md) 的读者和时间区分；[Humanizer-zh](https://github.com/op7418/Humanizer-zh/blob/main/SKILL.md) 的归因与确定程度核对；[human-format](https://github.com/caseclose/human-format/blob/main/SKILL.md) 的工程事项裁剪；[frontend-design](https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md) 的按内容组织视觉层级。版式保留两个板块，确认项合并到对应计划；浅绿纸面仅用一种默认强调色。HTML 工程分层与离线保存的取舍参考 [YFan-L/weekly-report-html-skill](https://github.com/YFan-L/weekly-report-html-skill/tree/main)，写作追问参考[王思睿的日报、周报、月报方法](https://zhuanlan.zhihu.com/p/473587204)；此包独立实现，不需安装上游 Skill。
+设计参考（不用在每周成稿中引用）：[Anthropic 3P](https://github.com/anthropics/skills/blob/main/skills/internal-comms/examples/3p-updates.md) 的读者和时间区分；[Humanizer-zh](https://github.com/op7418/Humanizer-zh/blob/main/SKILL.md) 的归因与确定程度核对；[human-format](https://github.com/caseclose/human-format/blob/main/SKILL.md) 的工程事项裁剪；[frontend-design](https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md) 的按内容组织视觉层级。版式保留两个板块，确认项合并到对应计划；浅雾灰纸面仅用雾蓝作强调色。HTML 工程分层与离线保存的取舍参考 [YFan-L/weekly-report-html-skill](https://github.com/YFan-L/weekly-report-html-skill/tree/main)，写作追问参考[王思睿的日报、周报、月报方法](https://zhuanlan.zhihu.com/p/473587204)；此包独立实现，不需安装上游 Skill。
